@@ -3,7 +3,7 @@ node_modules/
 out/
 .data/
 awesome-design-md/
-.env*
 !.env.example
 *.log
 .DS_Store
+config.bat
